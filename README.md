@@ -1,6 +1,7 @@
 # SEC EDGAR Filings, 10-K/8-K & Form 4 Insider Scraper (MCP)
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/caliberfoundry-sec-edgar-filings-insider-mcp-yqfmg2)](https://m8ven.ai/mcp/caliberfoundry/sec-edgar-filings-insider-mcp?s=readme)
+[![caliberfoundry/sec-edgar-filings-insider-mcp MCP server](https://glama.ai/mcp/servers/caliberfoundry/sec-edgar-filings-insider-mcp/badges/score.svg)](https://glama.ai/mcp/servers/caliberfoundry/sec-edgar-filings-insider-mcp)
 
 SEC EDGAR Filings Scraper, CIK Resolver & Form 4 Insider Tracker. Built by **Caliber Foundry** (`https://caliberfoundry.com/`) with dual **Apify Batch Actor** + real-time **Apify Standby Server Actor (`/mcp`)** support, **Pay-Per-Event** billing (`$0` start fee), and SEC-compliant `data.sec.gov` submissions JSON queries.
 
