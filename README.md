@@ -75,3 +75,25 @@ Zero monthly rental and zero actor start fee:
 - **Can I filter to Form 4 insider trades or 8-K events only?** Yes. Pass `"forms": ["4"]` or `"forms": ["8-K"]`, or call `get_insider_form4_filings` via MCP.
 - **Local CLI Skill ($19.00 on Agensi):** [https://www.agensi.io/skills/sec-edgar-filings-form-4-insider-intel](https://www.agensi.io/skills/sec-edgar-filings-form-4-insider-intel)
 - **Full Caliber Foundry MCP Catalog:** [https://caliberfoundry.com/mcp/](https://caliberfoundry.com/mcp/)
+
+## Self-Hosted & Local stdio Mode (Glama / Claude Desktop / Cursor)
+
+Running without Apify runtime environment variables automatically starts standard MCP `stdio` transport:
+
+```json
+{
+  "mcpServers": {
+    "sec-edgar-filings-insider-mcp": {
+      "command": "node",
+      "args": ["dist/src/main.js", "--stdio"]
+    }
+  }
+}
+```
+
+Or run via Docker directly over `stdio` or standalone HTTP (`--http`, `PORT=8080`):
+
+```bash
+docker build -t caliberfoundry/sec-edgar-filings-insider-mcp .
+docker run -i --rm caliberfoundry/sec-edgar-filings-insider-mcp
+```
