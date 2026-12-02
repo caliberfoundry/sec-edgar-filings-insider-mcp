@@ -1,5 +1,7 @@
 # SEC EDGAR Filings, 10-K/8-K & Form 4 Insider Scraper (MCP)
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/caliberfoundry-sec-edgar-filings-insider-mcp-yqfmg2)](https://m8ven.ai/mcp/caliberfoundry/sec-edgar-filings-insider-mcp?s=readme)
+
 SEC EDGAR Filings Scraper, CIK Resolver & Form 4 Insider Tracker. Built by **Caliber Foundry** (`https://caliberfoundry.com/`) with dual **Apify Batch Actor** + real-time **Apify Standby Server Actor (`/mcp`)** support, **Pay-Per-Event** billing (`$0` start fee), and SEC-compliant `data.sec.gov` submissions JSON queries.
 
 ---
@@ -70,5 +72,5 @@ Zero monthly rental and zero actor start fee:
 
 - **Do I need a paid SEC API key?** No. This Actor queries official public `sec.gov` / `data.sec.gov` JSON endpoints directly.
 - **Can I filter to Form 4 insider trades or 8-K events only?** Yes. Pass `"forms": ["4"]` or `"forms": ["8-K"]`, or call `get_insider_form4_filings` via MCP.
-- **Local CLI Skill ($19.00 on Agensi):** Coming live on `https://www.agensi.io/creators/caliberfoundry`
+- **Local CLI Skill ($19.00 on Agensi):** [https://www.agensi.io/skills/sec-edgar-filings-form-4-insider-intel](https://www.agensi.io/skills/sec-edgar-filings-form-4-insider-intel)
 - **Full Caliber Foundry MCP Catalog:** [https://caliberfoundry.com/mcp/](https://caliberfoundry.com/mcp/)
