@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.caliberfoundry/sec-edgar-filings-insider-mcp",
+  "title": "SEC EDGAR Filings & Form 4 Insider Scraper",
+  "description": "Query official SEC EDGAR 10-K, 10-Q, 8-K & Form 4 insider filings by ticker or CIK.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/caliberfoundry/sec-edgar-filings-insider-mcp",
+  "repository": {
+    "url": "https://github.com/caliberfoundry/sec-edgar-filings-insider-mcp",
+    "source": "github",
+    "id": "1481041986"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://caliberfoundry--sec-edgar-filings-insider-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token prefixed with Bearer (e.g. Bearer apify_api_...)",
+          "value": "Bearer {apify_api_token}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "apify_api_token": {
+              "description": "Your Apify API token from https://console.apify.com/settings/integrations",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

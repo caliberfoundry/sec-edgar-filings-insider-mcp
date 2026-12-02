@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "SEC EDGAR Filings Overview",
+      "transformation": {
+        "fields": [
+          "ticker",
+          "cik",
+          "companyName",
+          "sicDescription",
+          "form",
+          "filingDate",
+          "accessionNumber",
+          "primaryDocument",
+          "documentUrl",
+          "items"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "ticker": { "label": "Ticker", "format": "text" },
+          "cik": { "label": "CIK", "format": "text" },
+          "companyName": { "label": "Company", "format": "text" },
+          "sicDescription": { "label": "SIC Industry", "format": "text" },
+          "form": { "label": "Form", "format": "text" },
+          "filingDate": { "label": "Filed", "format": "text" },
+          "accessionNumber": { "label": "Accession", "format": "text" },
+          "primaryDocument": { "label": "Document", "format": "text" },
+          "documentUrl": { "label": "EDGAR URL", "format": "link" },
+          "items": { "label": "8-K Items", "format": "text" }
+        }
+      }
+    }
+  }
+}

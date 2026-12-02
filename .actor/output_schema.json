@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEC EDGAR Filings & Insider Output",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Extracted SEC EDGAR Filings",
+      "description": "Normalized SEC EDGAR filings with ticker, CIK, company name, SIC description, form code, filing date, and direct Archive document URL.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "SEC Run Summary (JSON)",
+      "description": "Company count, filing counts, form histogram, and Form 4 insider velocity.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/SUMMARY"
+    }
+  }
+}

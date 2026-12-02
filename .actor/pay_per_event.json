@@ -1,0 +1,14 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "minimalMaxTotalChargeUsd": 0.01,
+  "pricingPerEvent": {
+    "actorChargeEvents": {
+      "filing-extracted": {
+        "eventTitle": "SEC EDGAR Filing Record Extracted",
+        "eventDescription": "Charged once per normalized SEC EDGAR filing record (10-K, 10-Q, 8-K, Form 4, S-1, 13F) with direct Archive document URL.",
+        "eventPriceUsd": 0.006,
+        "isPrimary": true
+      }
+    }
+  }
+}

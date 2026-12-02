@@ -1,0 +1,41 @@
+{
+  "title": "SEC EDGAR Filings & Form 4 Insider Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "tickersOrCiks": {
+      "title": "Stock Tickers or SEC CIK Numbers",
+      "type": "array",
+      "description": "List of US stock ticker symbols (e.g. [\"AAPL\", \"NVDA\", \"MSFT\"]) or 10-digit SEC CIK strings.",
+      "editor": "stringList",
+      "prefill": ["AAPL", "NVDA"],
+      "default": ["AAPL"]
+    },
+    "forms": {
+      "title": "SEC Form Types Filter",
+      "type": "array",
+      "description": "Filter by SEC form codes such as [\"10-K\", \"10-Q\", \"8-K\", \"4\"]. Leave empty to return all recent forms.",
+      "editor": "stringList",
+      "prefill": ["10-K", "10-Q", "8-K", "4"],
+      "default": []
+    },
+    "maxFilingsPerCompany": {
+      "title": "Max Filings per Company",
+      "type": "integer",
+      "description": "Maximum recent SEC filing records extracted per ticker or CIK (1-100).",
+      "default": 15,
+      "prefill": 15,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "timeoutMs": {
+      "title": "SEC API Timeout (ms)",
+      "type": "integer",
+      "description": "Per-request HTTP timeout to data.sec.gov in milliseconds (1000-30000).",
+      "default": 10000,
+      "minimum": 1000,
+      "maximum": 30000
+    }
+  },
+  "required": ["tickersOrCiks"]
+}
